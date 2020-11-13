@@ -1,0 +1,1 @@
+Listed below are issues and bugs needing of repair and/or consideration in stages of further development
