@@ -9,7 +9,7 @@ You should see the following window in your browser:
 ### 3.
 Enter the following into the corresponding fields:
 
-JDBC URL: jdbc:h2:file:C:/data/test
+JDBC URL: jdbc:h2:mem:memdb
 
 User Name: sa
 
