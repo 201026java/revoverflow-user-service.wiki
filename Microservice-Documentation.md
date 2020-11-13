@@ -28,7 +28,7 @@ Upon inheriting the project from the first iteration, the backend was a single s
 
 #### Notes:
 * messaging queues are used to update any copies of the h2 database hosted by other duplicates of this service.
-* filtering retrieved questions is done through URL queries, and requires access to question service 
+* filtering retrieved answers is done through URL queries, and requires access to question service 
 
 
 ***
