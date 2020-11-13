@@ -1,6 +1,6 @@
-RSS interaction
-Rss data response:
+### RSS interaction
 ```
+Rss data response:
 {
     "userId": 13,
     "email": "user@rss.com",
@@ -22,5 +22,5 @@ Account entity:
     firstName-string
     lastName-string
 ```
-ERD:
+### Entity Relationship Diagram:
 IMAGE OF ERD HERE
