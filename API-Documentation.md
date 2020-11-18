@@ -23,4 +23,4 @@ Account entity:
     lastName-string
 ```
 ### Entity Relationship Diagram:
-[](https://user-images.githubusercontent.com/31218596/99594355-53b0a300-29b0-11eb-9e84-ba44a0c6d5a2.png)
+![ERD](https://user-images.githubusercontent.com/31218596/99594355-53b0a300-29b0-11eb-9e84-ba44a0c6d5a2.png)
