@@ -1,12 +1,10 @@
 # Tests
+Runs Junit 5 Jupiter
 
 ## AllTests
-The test Suite is run from here
+The test suite is run from here
 
-Tests are kept in 4 separate test classes:
-
-### UserApplicationTest
-Kept blank, but exists if any tests are needed for the class UserApplication
+Tests are kept in 3 separate test classes:
 
 ### UserControllerTest
 - #### will_return_user_with_a_status_of_200
